@@ -1,0 +1,1 @@
+Bu klasöre kendi Türkçe .epub veya .txt (örn. "Ahmet Hamdi Tanpınar - Saatleri Ayarlama Enstitüsü.txt") kitaplarınızı ekleyip `tools/build_quotes_db.py` komutunu çalıştırarak saat veritabanını kendi kitaplarınızla zenginleştirebilirsiniz.

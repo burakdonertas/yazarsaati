@@ -1,0 +1,20 @@
+# PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Personal user ebooks dropped into books/ (avoid accidentally committing copyrighted books)
+books/*.epub
+books/*.txt
+!books/README.txt

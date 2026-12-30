@@ -5,13 +5,13 @@
     "language": "tr",
     "generated_at": "2026-12-30",
     "total_minutes": 1440,
-    "covered_minutes": 707,
-    "missing_minutes": 733,
-    "coverage_percent": 49.1,
-    "total_quotes": 1264,
-    "turkish_author_quotes": 30,
-    "unique_authors": 405,
-    "unique_books": 698,
+    "covered_minutes": 726,
+    "missing_minutes": 714,
+    "coverage_percent": 50.42,
+    "total_quotes": 1292,
+    "turkish_author_quotes": 58,
+    "unique_authors": 406,
+    "unique_books": 713,
     "sources": [
       "Türkçe Vikikaynak (tr.wikisource.org) — Kamu malı / CC BY-SA 4.0 Türk edebiyatı eserleri",
       "Türkçe Vikisöz (tr.wikiquote.org) — CC BY-SA 4.0 Türk yazar alıntıları",
@@ -32,22 +32,32 @@
       },
       {
         "time": "00:00",
-        "before": "Ocağın üstündeki harap ve ihtiyar saat ",
-        "time_phrase": "gece yarısının",
-        "after": " geçmiş olduğunu gösteriyordu.",
-        "quote": "Ocağın üstündeki harap ve ihtiyar saat gece yarısının geçmiş olduğunu gösteriyordu.",
-        "title": "Bomba",
-        "author": "Ömer Seyfettin",
+        "before": "Dün ",
+        "time_phrase": "gece yarısı",
+        "after": " karanlık bir sokakta gördüğü bir adamı tanımasına imkân var mıydı?",
+        "quote": "Dün gece yarısı karanlık bir sokakta gördüğü bir adamı tanımasına imkân var mıydı?",
+        "title": "Kürk Mantolu Madonna",
+        "author": "Sabahattin Ali",
         "turkish_author": true
       },
       {
         "time": "00:00",
-        "before": "Dün ",
+        "before": "Bu saatte kurt kuş uykuda... Siz ",
         "time_phrase": "gece yarısı",
-        "after": " karanlık bir sokakta gördüğü bir adamı tanımasına imkân var mıvdı?",
-        "quote": "Dün gece yarısı karanlık bir sokakta gördüğü bir adamı tanımasına imkân var mıvdı?",
-        "title": "Kürk Mantolu Madonna",
-        "author": "Sabahattin Ali",
+        "after": " buraya toplanıp da ne kumpas kuruyorsunuz?",
+        "quote": "Bu saatte kurt kuş uykuda... Siz gece yarısı buraya toplanıp da ne kumpas kuruyorsunuz?",
+        "title": "Şıpsevdi",
+        "author": "Hüseyin Rahmi Gürpınar",
+        "turkish_author": true
+      },
+      {
+        "time": "00:00",
+        "before": "— Siz ne arar burada ",
+        "time_phrase": "gece yarısında",
+        "after": "?.. Raci revolverini yoklayarak: — Senin ne vazifen? Sen kimsin, bekçi misin?",
+        "quote": "— Siz ne arar burada gece yarısında?.. Raci revolverini yoklayarak: — Senin ne vazifen? Sen kimsin, bekçi misin?",
+        "title": "Şıpsevdi",
+        "author": "Hüseyin Rahmi Gürpınar",
         "turkish_author": true
       }
     ],
@@ -137,6 +147,18 @@
         "turkish_author": false
       }
     ],
+    "00:04": [
+      {
+        "time": "00:04",
+        "before": "Vakit ",
+        "time_phrase": "gece yarısını geçmişti",
+        "after": ". Uyumaktan ve böylece şoförü başıboş bırakmaktan korkuyorduk.",
+        "quote": "Vakit gece yarısını geçmişti. Uyumaktan ve böylece şoförü başıboş bırakmaktan korkuyorduk.",
+        "title": "Uyku",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      }
+    ],
     "00:05": [
       {
         "time": "00:05",
@@ -167,6 +189,18 @@
         "title": "Burada konuşamayız, dedi. Başka bir yere gitmeliyiz.",
         "author": "Henry Kitchell Webster",
         "turkish_author": false
+      }
+    ],
+    "00:06": [
+      {
+        "time": "00:06",
+        "before": "Böyle ",
+        "time_phrase": "gece yarısından sonra",
+        "after": " inlemeye mahkûm o evin içinde kendinden başka biri daha mı vardı?",
+        "quote": "Böyle gece yarısından sonra inlemeye mahkûm o evin içinde kendinden başka biri daha mı vardı?",
+        "title": "Şıpsevdi",
+        "author": "Hüseyin Rahmi Gürpınar",
+        "turkish_author": true
       }
     ],
     "00:07": [
@@ -201,6 +235,18 @@
         "title": "Kırmızı İz",
         "author": "R. Austin Freeman",
         "turkish_author": false
+      }
+    ],
+    "00:09": [
+      {
+        "time": "00:09",
+        "before": "Gazinonun asıl neşesi ",
+        "time_phrase": "gece yarısından sonra",
+        "after": " başladı.",
+        "quote": "Gazinonun asıl neşesi gece yarısından sonra başladı.",
+        "title": "Kürk Mantolu Madonna",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "00:10": [
@@ -674,16 +720,6 @@
     "01:00": [
       {
         "time": "01:00",
-        "before": "Türk muhitinde, gece alaturka ",
-        "time_phrase": "saat birden",
-        "after": " sonra bütün perdeler iner, sokaklar tenhalaşır.",
-        "quote": "Türk muhitinde, gece alaturka saat birden sonra bütün perdeler iner, sokaklar tenhalaşır.",
-        "title": "Aşk Dalgası",
-        "author": "Ömer Seyfettin",
-        "turkish_author": true
-      },
-      {
-        "time": "01:00",
         "before": "Şu an aç değildi, otelde güzel bir kahvaltı yapmıştı, ama ",
         "time_phrase": "saat birde",
         "after": " yiyeceğe ihtiyaç duyacaktı.",
@@ -701,6 +737,28 @@
         "title": "Sefaletler",
         "author": "Victor Hugo",
         "turkish_author": false
+      },
+      {
+        "time": "01:00",
+        "before": "",
+        "time_phrase": "Gece yarısını bir saat geçe",
+        "after": " Alsancak’tan kalkıp Ankara’ya gidecek olan tren için birkaç gün önce bilet almıştım.",
+        "quote": "Gece yarısını bir saat geçe Alsancak’tan kalkıp Ankara’ya gidecek olan tren için birkaç gün önce bilet almıştım.",
+        "title": "Çirkince",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      }
+    ],
+    "01:02": [
+      {
+        "time": "01:02",
+        "before": "Gece ",
+        "time_phrase": "saat biri geçiyor",
+        "after": ". Pansiyonda ışıklar söndü.",
+        "quote": "Gece saat biri geçiyor. Pansiyonda ışıklar söndü.",
+        "title": "Dünyanın Mihveri Kadın mı, Para mı?",
+        "author": "Hüseyin Rahmi Gürpınar",
+        "turkish_author": true
       }
     ],
     "01:05": [
@@ -1141,6 +1199,16 @@
         "title": "Altın Yol",
         "author": "L. M. Montgomery",
         "turkish_author": false
+      },
+      {
+        "time": "02:00",
+        "before": "",
+        "time_phrase": "Gece yarısından iki saat",
+        "after": " kadar sonra trenimiz Sıvas’a geldi.",
+        "quote": "Gece yarısından iki saat kadar sonra trenimiz Sıvas’a geldi.",
+        "title": "Bir Mesleğin Başlangıcı",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "02:05": [
@@ -1351,17 +1419,19 @@
         "turkish_author": false
       }
     ],
-    "02:30": [
+    "02:29": [
       {
-        "time": "02:30",
-        "before": "",
-        "time_phrase": "Saat iki buçuğa",
-        "after": " doğru Tiergarten’den geçerek Maria Puder’in oturduğu eve yaklaştım.",
-        "quote": "Saat iki buçuğa doğru Tiergarten’den geçerek Maria Puder’in oturduğu eve yaklaştım.",
+        "time": "02:29",
+        "before": "… ince giyinmiş kadınlar, bu havada ve böyle ",
+        "time_phrase": "gece yarısından iki üç saat sonra",
+        "after": " ilkbahar safasına çıkmış gibi keyifli kahkahalar atıyorlar, şarkılar söylüyorlardı.",
+        "quote": "… ince giyinmiş kadınlar, bu havada ve böyle gece yarısından iki üç saat sonra ilkbahar safasına çıkmış gibi keyifli kahkahalar atıyorlar, şarkılar söylüyorlardı.",
         "title": "Kürk Mantolu Madonna",
         "author": "Sabahattin Ali",
         "turkish_author": true
-      },
+      }
+    ],
+    "02:30": [
       {
         "time": "02:30",
         "before": "Aynı gece Wilbur, sancak başındaki hamakta, yaklaşık ",
@@ -1920,16 +1990,6 @@
       }
     ],
     "03:30": [
-      {
-        "time": "03:30",
-        "before": "",
-        "time_phrase": "Saat üç buçuğa",
-        "after": " geliyordu. Acaba uyandı mı?",
-        "quote": "Saat üç buçuğa geliyordu. Acaba uyandı mı?",
-        "title": "Kürk Mantolu Madonna",
-        "author": "Sabahattin Ali",
-        "turkish_author": true
-      },
       {
         "time": "03:30",
         "before": "Hatta sabahın ta kendisinden önce, ",
@@ -3342,16 +3402,6 @@
     "06:00": [
       {
         "time": "06:00",
-        "before": "Dükkânlardan birinin önünde sallanan kocaman ",
-        "time_phrase": "saat altıyı",
-        "after": " gösteriyordu.",
-        "quote": "Dükkânlardan birinin önünde sallanan kocaman saat altıyı gösteriyordu.",
-        "title": "Kürk Mantolu Madonna",
-        "author": "Sabahattin Ali",
-        "turkish_author": true
-      },
-      {
-        "time": "06:00",
         "before": "“Sekreter, Bay Joseph Stangerson,” dedi Lestrade ciddi bir sesle, “bu sabah ",
         "time_phrase": "saat altı",
         "after": " civarında Halliday’in Özel Otelinde öldürüldü.”",
@@ -3658,16 +3708,6 @@
       }
     ],
     "06:30": [
-      {
-        "time": "06:30",
-        "before": "",
-        "time_phrase": "Saat altı buçuğa",
-        "after": " gelince beni gezintide yalnız bırakır, eve döner, yedi buçuğa kadar yemeği hazırlar, ben gelince yemeği hazır bulur, otururum.",
-        "quote": "Saat altı buçuğa gelince beni gezintide yalnız bırakır, eve döner, yedi buçuğa kadar yemeği hazırlar, ben gelince yemeği hazır bulur, otururum.",
-        "title": "Fon Sadriştayn’ın Karısı",
-        "author": "Ömer Seyfettin",
-        "turkish_author": true
-      },
       {
         "time": "06:30",
         "before": "Şimdi, sabahın ",
@@ -4246,6 +4286,16 @@
     "07:30": [
       {
         "time": "07:30",
+        "before": "Aksaray’da oturur, bir tramvay, bir vapur, yirmi dakika da yayan yol, ",
+        "time_phrase": "saat yedi buçukta",
+        "after": " hastanededir.",
+        "quote": "Aksaray’da oturur, bir tramvay, bir vapur, yirmi dakika da yayan yol, saat yedi buçukta hastanededir.",
+        "title": "Cankurtaran",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      },
+      {
+        "time": "07:30",
         "before": "“Lütfen,” dedi, “faturayı bu gece burada ödeyin. Yarın sabah ",
         "time_phrase": "yedi buçuk",
         "after": " treniyle ayrılıyoruz.”",
@@ -4666,6 +4716,16 @@
     "08:00": [
       {
         "time": "08:00",
+        "before": "Ben ",
+        "time_phrase": "saat sekizde",
+        "after": " gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
+        "quote": "Ben saat sekizde gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
+        "title": "Fon Sadriştayn’ın Karısı",
+        "author": "Ömer Seyfettin",
+        "turkish_author": true
+      },
+      {
+        "time": "08:00",
         "before": "Sabah ",
         "time_phrase": "saat sekizde",
         "after": " görüşürüz ve o zaman cenaze kortejinin sırasını düzenleriz.",
@@ -4683,6 +4743,16 @@
         "title": "Hasatçı",
         "author": "Gene Stratton-Porter",
         "turkish_author": false
+      },
+      {
+        "time": "08:00",
+        "before": "",
+        "time_phrase": "Saat daha sekiz",
+        "after": "... Benim bir saat daha vaktim var. İsterseniz yürüyelim.",
+        "quote": "Saat daha sekiz... Benim bir saat daha vaktim var. İsterseniz yürüyelim.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "08:02": [
@@ -5267,6 +5337,18 @@
         "title": "Torchy ile Devam",
         "author": "Sewell Ford",
         "turkish_author": false
+      }
+    ],
+    "08:54": [
+      {
+        "time": "08:54",
+        "before": "Kolundaki saate baktı; ",
+        "time_phrase": "dokuza geliyordu",
+        "after": ". “Tramvaya bineyim!” dedi.",
+        "quote": "Kolundaki saate baktı; dokuza geliyordu. “Tramvaya bineyim!” dedi.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "08:55": [
@@ -6029,6 +6111,18 @@
         "turkish_author": false
       }
     ],
+    "09:57": [
+      {
+        "time": "09:57",
+        "before": "Saate baktı, ",
+        "time_phrase": "ona geliyordu",
+        "after": ". “Gene geç kaldım!” diye düşündü. Fakat bu da onun neşesini bozmadı.",
+        "quote": "Saate baktı, ona geliyordu. “Gene geç kaldım!” diye düşündü. Fakat bu da onun neşesini bozmadı.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      }
+    ],
     "09:59": [
       {
         "time": "09:59",
@@ -6391,6 +6485,16 @@
         "title": "Gizli Ajan",
         "author": "Joseph Conrad",
         "turkish_author": false
+      },
+      {
+        "time": "10:30",
+        "before": "Saatin o esnada alafranga ",
+        "time_phrase": "on buçuk",
+        "after": " olmasına göre, köylüler alaturka zamanı hesaplamaktalar iken rençperin gözü sabit bir bakışla saate dikildi.",
+        "quote": "Saatin o esnada alafranga on buçuk olmasına göre, köylüler alaturka zamanı hesaplamaktalar iken rençperin gözü sabit bir bakışla saate dikildi.",
+        "title": "Eşkıya İninde",
+        "author": "Hüseyin Rahmi Gürpınar",
+        "turkish_author": true
       }
     ],
     "10:31": [
@@ -8375,6 +8479,18 @@
         "turkish_author": false
       }
     ],
+    "13:57": [
+      {
+        "time": "13:57",
+        "before": "… pis pis düşünmeye başladım: Daha ",
+        "time_phrase": "saat iki",
+        "after": " bile değildi. Bineceğim trene demek ki daha on iki saatten fazla vardı.",
+        "quote": "… pis pis düşünmeye başladım: Daha saat iki bile değildi. Bineceğim trene demek ki daha on iki saatten fazla vardı.",
+        "title": "Çirkince",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      }
+    ],
     "13:58": [
       {
         "time": "13:58",
@@ -8417,6 +8533,26 @@
         "title": "Mark Twaın'in Yabancı bir Gezgini",
         "author": "Mark Twain",
         "turkish_author": false
+      },
+      {
+        "time": "14:00",
+        "before": "",
+        "time_phrase": "Saat ikiye",
+        "after": " kadar kahvenin karşısındaki lokantaya gelenleri gözden geçirdiler.",
+        "quote": "Saat ikiye kadar kahvenin karşısındaki lokantaya gelenleri gözden geçirdiler.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      },
+      {
+        "time": "14:00",
+        "before": "Bedri ile beraber bir aşçıda yemek yiyecekler, ",
+        "time_phrase": "saat ikide",
+        "after": " tevkifhaneye uğrayacaklardı.",
+        "quote": "Bedri ile beraber bir aşçıda yemek yiyecekler, saat ikide tevkifhaneye uğrayacaklardı.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "14:05": [
@@ -8941,6 +9077,26 @@
         "title": "Siyah Güzel",
         "author": "Anna Sewell",
         "turkish_author": false
+      },
+      {
+        "time": "15:00",
+        "before": "Buradaki köprünün üzerinden Maria Puder’in evi görünüyordu. ",
+        "time_phrase": "Saat henüz üçtü",
+        "after": ". Evin camları parladığı için pencerelerin arkasında kimse bulunup bulunmadığı görünmüyordu.",
+        "quote": "Buradaki köprünün üzerinden Maria Puder’in evi görünüyordu. Saat henüz üçtü. Evin camları parladığı için pencerelerin arkasında kimse bulunup bulunmadığı görünmüyordu.",
+        "title": "Kürk Mantolu Madonna",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      },
+      {
+        "time": "15:00",
+        "before": "Ben sana eylülün yirmi dördüncü günü ",
+        "time_phrase": "saat üçte",
+        "after": " ‘Boulevard des Italiens’da köşe başında rast gelmedim miydi?",
+        "quote": "Ben sana eylülün yirmi dördüncü günü saat üçte ‘Boulevard des Italiens’da köşe başında rast gelmedim miydi?",
+        "title": "Mürebbiye",
+        "author": "Hüseyin Rahmi Gürpınar",
+        "turkish_author": true
       }
     ],
     "15:05": [
@@ -9567,6 +9723,28 @@
         "title": "Üç Kişi bir Teknede",
         "author": "Jerome K. Jerome",
         "turkish_author": false
+      },
+      {
+        "time": "16:00",
+        "before": "",
+        "time_phrase": "Saat henüz dörttü",
+        "after": ". Konservatuvarın önüne gelince ne yapacağını şaşırdı.",
+        "quote": "Saat henüz dörttü. Konservatuvarın önüne gelince ne yapacağını şaşırdı.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      }
+    ],
+    "16:05": [
+      {
+        "time": "16:05",
+        "before": "Dirim Yurdu’nun sahibidir, ",
+        "time_phrase": "saat dörtten sonra",
+        "after": " hep orada bulunur. Al istersen adresini vereyim.",
+        "quote": "Dirim Yurdu’nun sahibidir, saat dörtten sonra hep orada bulunur. Al istersen adresini vereyim.",
+        "title": "Böbrek",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "16:09": [
@@ -9845,6 +10023,16 @@
         "title": "Seksen Günde Etrafında Dünya Turu",
         "author": "Jules Verne",
         "turkish_author": false
+      },
+      {
+        "time": "16:30",
+        "before": "Akşam treni ",
+        "time_phrase": "saat dört buçukta",
+        "after": " geldiği için yazın ortalık kararmadan köye dönebiliyordu.",
+        "quote": "Akşam treni saat dört buçukta geldiği için yazın ortalık kararmadan köye dönebiliyordu.",
+        "title": "Ayran",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "16:35": [
@@ -10699,6 +10887,16 @@
         "title": "O Öncüler!",
         "author": "Willa Cather",
         "turkish_author": false
+      },
+      {
+        "time": "18:00",
+        "before": "Sokağa çıktığı zaman ",
+        "time_phrase": "saat altıya gelmiş",
+        "after": ", caddeleri ter kokulu ve aceleci bir kalabalık doldurmaya başlamıştı.",
+        "quote": "Sokağa çıktığı zaman saat altıya gelmiş, caddeleri ter kokulu ve aceleci bir kalabalık doldurmaya başlamıştı.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "18:02": [
@@ -11315,6 +11513,16 @@
         "title": "Neşe Evi",
         "author": "Edith Wharton",
         "turkish_author": false
+      },
+      {
+        "time": "19:00",
+        "before": "Bu akşam ",
+        "time_phrase": "saat yedide",
+        "after": " teşrif ediniz. Sekize kadar olan zamanımı size hasredebilirim.",
+        "quote": "Bu akşam saat yedide teşrif ediniz. Sekize kadar olan zamanımı size hasredebilirim.",
+        "title": "Ölüm Bir Kurtuluş mudur?",
+        "author": "Hüseyin Rahmi Gürpınar",
+        "turkish_author": true
       }
     ],
     "19:02": [
@@ -11844,16 +12052,6 @@
     "20:00": [
       {
         "time": "20:00",
-        "before": "Ben ",
-        "time_phrase": "saat sekizde",
-        "after": " gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
-        "quote": "Ben saat sekizde gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
-        "title": "Fon Sadriştayn’ın Karısı",
-        "author": "Ömer Seyfettin",
-        "turkish_author": true
-      },
-      {
-        "time": "20:00",
         "before": "O gece Sainte-Agnes'teki tüm dükkânlar ",
         "time_phrase": "saat sekizde",
         "after": " kapandı, böylece tüccarlar ve kâtipleri panayıra katılabilsin.",
@@ -11861,6 +12059,18 @@
         "title": "O Öncüler!",
         "author": "Willa Cather",
         "turkish_author": false
+      }
+    ],
+    "20:02": [
+      {
+        "time": "20:02",
+        "before": "Birkaç gün daha gürültüsüz, patırtısız bir yolculuktan sonra, gece ",
+        "time_phrase": "saat sekiz sularında",
+        "after": ", vapur İstanbul’a vardı.",
+        "quote": "Birkaç gün daha gürültüsüz, patırtısız bir yolculuktan sonra, gece saat sekiz sularında, vapur İstanbul’a vardı.",
+        "title": "Portakal",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "20:03": [
@@ -12297,6 +12507,18 @@
         "turkish_author": false
       }
     ],
+    "20:54": [
+      {
+        "time": "20:54",
+        "before": "Ne gece yarısı? ",
+        "time_phrase": "Saat daha dokuza",
+        "after": " bile gelmedi.",
+        "quote": "Ne gece yarısı? Saat daha dokuza bile gelmedi.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      }
+    ],
     "20:55": [
       {
         "time": "20:55",
@@ -12360,16 +12582,6 @@
     "21:00": [
       {
         "time": "21:00",
-        "before": "",
-        "time_phrase": "Saat tam dokuzda",
-        "after": ", ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
-        "quote": "Saat tam dokuzda, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
-        "title": "Kürk Mantolu Madonna",
-        "author": "Sabahattin Ali",
-        "turkish_author": true
-      },
-      {
-        "time": "21:00",
         "before": "Pequod'un ateş kazanları, bu yolculukta ilk kez gece ",
         "time_phrase": "saat dokuz",
         "after": " civarında çalıştırılmıştı.",
@@ -12399,6 +12611,18 @@
         "title": "Beş Şehirin Matadörü",
         "author": "Arnold Bennett",
         "turkish_author": false
+      }
+    ],
+    "21:04": [
+      {
+        "time": "21:04",
+        "before": "Sokaklar tenhaydı. Bütün dükkânlar kapandığına göre ",
+        "time_phrase": "saat dokuzu geçmiş",
+        "after": " olacaktı.",
+        "quote": "Sokaklar tenhaydı. Bütün dükkânlar kapandığına göre saat dokuzu geçmiş olacaktı.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "21:05": [
@@ -12887,6 +13111,18 @@
         "title": "Far from the Madding Crowd",
         "author": "Thomas Hardy",
         "turkish_author": false
+      }
+    ],
+    "21:57": [
+      {
+        "time": "21:57",
+        "before": "Her zaman olduğu gibi, beş altı lügat yardımı ile, çok kere tıp terimlerinin önce Fransızcasını, sonra Türkçesini araya araya, gece ",
+        "time_phrase": "saat ona doğru",
+        "after": " tercümeyi bitirdim.",
+        "quote": "Her zaman olduğu gibi, beş altı lügat yardımı ile, çok kere tıp terimlerinin önce Fransızcasını, sonra Türkçesini araya araya, gece saat ona doğru tercümeyi bitirdim.",
+        "title": "Dekolman",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "21:59": [
@@ -13398,8 +13634,8 @@
         "time": "22:55",
         "before": "",
         "time_phrase": "Saat on bire",
-        "after": " kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu bekledim.",
-        "quote": "Saat on bire kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu bekledim.",
+        "after": " kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu beklemeğe başladım. Fakat gelmedi.",
+        "quote": "Saat on bire kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu beklemeğe başladım. Fakat gelmedi.",
         "title": "Kürk Mantolu Madonna",
         "author": "Sabahattin Ali",
         "turkish_author": true
@@ -13413,6 +13649,18 @@
         "title": "Savaşın Ucu",
         "author": "William MacLeod Raine",
         "turkish_author": false
+      }
+    ],
+    "22:57": [
+      {
+        "time": "22:57",
+        "before": "Bir aralık, meçhul bir kuvvet tarafından dürtülmüş gibi sözümü kestim ve saatime baktım. ",
+        "time_phrase": "On bire geliyordu",
+        "after": ". Etrafımızdaki masalarda kimseler kalmamıştı.",
+        "quote": "Bir aralık, meçhul bir kuvvet tarafından dürtülmüş gibi sözümü kestim ve saatime baktım. On bire geliyordu. Etrafımızdaki masalarda kimseler kalmamıştı.",
+        "title": "Kürk Mantolu Madonna",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "22:58": [
@@ -13457,6 +13705,16 @@
         "title": "Operanın Hayaleti",
         "author": "Gaston Leroux",
         "turkish_author": false
+      },
+      {
+        "time": "23:00",
+        "before": "Karşılarındaki altı köşeli tahta duvar saati ",
+        "time_phrase": "on biri",
+        "after": " gösteriyordu.",
+        "quote": "Karşılarındaki altı köşeli tahta duvar saati on biri gösteriyordu.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "23:03": [
@@ -13919,6 +14177,30 @@
         "turkish_author": false
       }
     ],
+    "23:48": [
+      {
+        "time": "23:48",
+        "before": "Cıvık, yağmurlu bir havada Beyoğlu’nda yürüyordum. Vakit ",
+        "time_phrase": "gece yarısına yaklaşmıştı",
+        "after": ".",
+        "quote": "Cıvık, yağmurlu bir havada Beyoğlu’nda yürüyordum. Vakit gece yarısına yaklaşmıştı.",
+        "title": "Cigara",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      }
+    ],
+    "23:49": [
+      {
+        "time": "23:49",
+        "before": "Böyle ",
+        "time_phrase": "gece yarısına yakın",
+        "after": " değil, hatta yatsıdan sonra sokakta, bâhusus böyle şehir kenarında kimsenin dolaşmasına ağamızın razı olmadığını bilmiyor musun?",
+        "quote": "Böyle gece yarısına yakın değil, hatta yatsıdan sonra sokakta, bâhusus böyle şehir kenarında kimsenin dolaşmasına ağamızın razı olmadığını bilmiyor musun?",
+        "title": "Diyet",
+        "author": "Ömer Seyfettin",
+        "turkish_author": true
+      }
+    ],
     "23:50": [
       {
         "time": "23:50",
@@ -13951,6 +14233,30 @@
         "turkish_author": false
       }
     ],
+    "23:51": [
+      {
+        "time": "23:51",
+        "before": "Emine teyzelerin kapısını çaldığı zaman saat ",
+        "time_phrase": "gece yarısına yaklaşmış",
+        "after": " bulunuyordu.",
+        "quote": "Emine teyzelerin kapısını çaldığı zaman saat gece yarısına yaklaşmış bulunuyordu.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      }
+    ],
+    "23:52": [
+      {
+        "time": "23:52",
+        "before": "Vakit ",
+        "time_phrase": "gece yarısına yaklaşmış",
+        "after": ", sokaklarda gürültü kesilmişti.",
+        "quote": "Vakit gece yarısına yaklaşmış, sokaklarda gürültü kesilmişti.",
+        "title": "İçimizdeki Şeytan",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
+      }
+    ],
     "23:53": [
       {
         "time": "23:53",
@@ -13961,6 +14267,18 @@
         "title": "Bir Evlilik Komedisi",
         "author": "Guy de Maupassant",
         "turkish_author": false
+      }
+    ],
+    "23:54": [
+      {
+        "time": "23:54",
+        "before": "Vakit ",
+        "time_phrase": "gece yarısına yaklaşmıştı",
+        "after": ". İsmail arabayı iki katlı bir kapının önünde durdurdu.",
+        "quote": "Vakit gece yarısına yaklaşmıştı. İsmail arabayı iki katlı bir kapının önünde durdurdu.",
+        "title": "Kuyucaklı Yusuf",
+        "author": "Sabahattin Ali",
+        "turkish_author": true
       }
     ],
     "23:55": [

@@ -1,0 +1,1671 @@
+{
+  "metadata": {
+    "language": "en",
+    "description": "English literary clock candidates for minutes absent from burakdonertas/yazarsaati dataset 1.0.0 (2026-12-30).",
+    "covered_minutes": 100,
+    "am_pm_confirmed_minutes": 8,
+    "total_quotes": 104,
+    "sources": [
+      "Project Gutenberg"
+    ],
+    "rights_note": "Public-domain source editions selected by author/edition checks. Review local rights and exact time context before reuse; rows with am_pm_confirmed=false are 12-hour clock wording only, not confirmed morning/evening."
+  },
+  "minutes": {
+    "00:18": [
+      {
+        "time": "00:18",
+        "before": "… her, and his train left at ",
+        "time_phrase": "twelve-eighteen",
+        "after": " that night. His trunk and suitcase awaited him …",
+        "quote": "… her, and his train left at twelve-eighteen that night. His trunk and suitcase awaited him …",
+        "title": "This Side of Paradise",
+        "author": "F. Scott Fitzgerald",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/805",
+        "am_pm_confirmed": true,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "00:23": [
+      {
+        "time": "00:23",
+        "before": "The time, now, was ",
+        "time_phrase": "twenty-three minutes past twelve",
+        "after": ". The next half hour, at most, would decide …",
+        "quote": "The time, now, was twenty-three minutes past twelve. The next half hour, at most, would decide …",
+        "title": "The Moonstone",
+        "author": "Wilkie Collins",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/155",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "00:32": [
+      {
+        "time": "00:32",
+        "before": "\"Eh--she intended to meet you at ",
+        "time_phrase": "12.32",
+        "after": ".\"",
+        "quote": "\"Eh--she intended to meet you at 12.32.\"",
+        "title": "Amusement Only",
+        "author": "Richard Marsh",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/38188",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "00:47": [
+      {
+        "time": "00:47",
+        "before": "… Reform is famous. He rose at ",
+        "time_phrase": "thirteen minutes to one",
+        "after": ", and directed his steps towards the large hall, …",
+        "quote": "… Reform is famous. He rose at thirteen minutes to one, and directed his steps towards the large hall, …",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "00:51": [
+      {
+        "time": "00:51",
+        "before": "‘Well, they’re at Luton at ",
+        "time_phrase": "12.51",
+        "after": ". But that’s another case of St Albans. You …",
+        "quote": "‘Well, they’re at Luton at 12.51. But that’s another case of St Albans. You …",
+        "title": "The Beetle",
+        "author": "Richard Marsh",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/5164",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "00:57": [
+      {
+        "time": "00:57",
+        "before": "At ",
+        "time_phrase": "three minutes of one",
+        "after": " o'clock he handed a sheet of blank paper …",
+        "quote": "At three minutes of one o'clock he handed a sheet of blank paper …",
+        "title": "The Leak",
+        "author": "Jacques Futrelle",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/37146",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      },
+      {
+        "time": "00:57",
+        "before": "… and before that clock strikes—it wants ",
+        "time_phrase": "three minutes of one",
+        "after": "—you’re a free woman!’",
+        "quote": "… and before that clock strikes—it wants three minutes of one—you’re a free woman!’",
+        "title": "Wuthering Heights",
+        "author": "Emily Brontë",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/768",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "01:13": [
+      {
+        "time": "01:13",
+        "before": "It was ",
+        "time_phrase": "thirteen minutes past one",
+        "after": ".",
+        "quote": "It was thirteen minutes past one.",
+        "title": "A Journey into the Interior of the Earth",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/3748",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "01:17": [
+      {
+        "time": "01:17",
+        "before": "… time. I recollect that it was ",
+        "time_phrase": "seventeen minutes past one",
+        "after": " precisely when our forward “look-out” discerned the lights …",
+        "quote": "… time. I recollect that it was seventeen minutes past one precisely when our forward “look-out” discerned the lights …",
+        "title": "The Diamond Ship",
+        "author": "Max Pemberton",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/55993",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "01:19": [
+      {
+        "time": "01:19",
+        "before": "… m., which carried the game to ",
+        "time_phrase": "1.19 a. m.",
+        "after": " And Rubinstein’s moves during that time took forty-nine …",
+        "quote": "… m., which carried the game to 1.19 a. m. And Rubinstein’s moves during that time took forty-nine …",
+        "title": "The Bishop murder case",
+        "author": "S. S. Van Dine",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/75157",
+        "am_pm_confirmed": true,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "01:29": [
+      {
+        "time": "01:29",
+        "before": "… train is due at Bedford at ",
+        "time_phrase": "1.29",
+        "after": "--send your wire there. There ought to be plenty …",
+        "quote": "… train is due at Bedford at 1.29--send your wire there. There ought to be plenty …",
+        "title": "The Beetle",
+        "author": "Richard Marsh",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/5164",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "01:41": [
+      {
+        "time": "01:41",
+        "before": "… over his berth; and it was ",
+        "time_phrase": "nineteen minutes to two",
+        "after": " when he returned, head first, with the phial …",
+        "quote": "… over his berth; and it was nineteen minutes to two when he returned, head first, with the phial …",
+        "title": "The Amateur Cracksman",
+        "author": "E. W. Hornung",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/706",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "02:01": [
+      {
+        "time": "02:01",
+        "before": "Arthur arrived in London at ",
+        "time_phrase": "one minute past two",
+        "after": ". He got out of the train with no …",
+        "quote": "Arthur arrived in London at one minute past two. He got out of the train with no …",
+        "title": "The Matador of the Five Towns and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12995",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "03:01": [
+      {
+        "time": "03:01",
+        "before": "… message which was coming. Exactly at ",
+        "time_phrase": "one minute after three",
+        "after": " he said suddenly:",
+        "quote": "… message which was coming. Exactly at one minute after three he said suddenly:",
+        "title": "The Fellowship of the Frog",
+        "author": "Edgar Wallace",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/69789",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "03:33": [
+      {
+        "time": "03:33",
+        "before": "… 21 June (S. Aloysius Gonzaga), sunrise ",
+        "time_phrase": "3.33 a.m.",
+        "after": ", sunset 8.29 p.m.",
+        "quote": "… 21 June (S. Aloysius Gonzaga), sunrise 3.33 a.m., sunset 8.29 p.m.",
+        "title": "Ulysses",
+        "author": "James Joyce",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/4300",
+        "am_pm_confirmed": true,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "03:51": [
+      {
+        "time": "03:51",
+        "before": "… _Whitaker_) that the sun rose at ",
+        "time_phrase": "3.51",
+        "after": ", in case he thought of breaking in anywhere …",
+        "quote": "… _Whitaker_) that the sun rose at 3.51, in case he thought of breaking in anywhere …",
+        "title": "Mr. Justice Raffles",
+        "author": "E. W. Hornung",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/9806",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "03:57": [
+      {
+        "time": "03:57",
+        "before": "… landing of the double staircase indicated ",
+        "time_phrase": "three minutes to four",
+        "after": ". During the drive she had begun by expecting …",
+        "quote": "… landing of the double staircase indicated three minutes to four. During the drive she had begun by expecting …",
+        "title": "Leonora",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/13723",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "04:02": [
+      {
+        "time": "04:02",
+        "before": "… at his watch, which stood at ",
+        "time_phrase": "two minutes past four",
+        "after": ", and dropped the letter into the box.",
+        "quote": "… at his watch, which stood at two minutes past four, and dropped the letter into the box.",
+        "title": "The shadow of the Wolf",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/75244",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "04:31": [
+      {
+        "time": "04:31",
+        "before": "… leaves Liverpool at six o'clock. At ",
+        "time_phrase": "four thirty-one",
+        "after": " exactly by the station clock the special train, …",
+        "quote": "… leaves Liverpool at six o'clock. At four thirty-one exactly by the station clock the special train, …",
+        "title": "Tales of Terror and Mystery",
+        "author": "Arthur Conan Doyle",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/537",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "04:47": [
+      {
+        "time": "04:47",
+        "before": "… Swanstead arriving at Lambeth Bridge at ",
+        "time_phrase": "4.47",
+        "after": ",” remarked Beedel.",
+        "quote": "… Swanstead arriving at Lambeth Bridge at 4.47,” remarked Beedel.",
+        "title": "The eyes of Max Carrados",
+        "author": "Ernest Bramah",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/77788",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "04:52": [
+      {
+        "time": "04:52",
+        "before": "… W. C., Liverpool.--Special passed here at ",
+        "time_phrase": "4:52",
+        "after": ", well up to time.--Dowster, St. Helens.\"",
+        "quote": "… W. C., Liverpool.--Special passed here at 4:52, well up to time.--Dowster, St. Helens.\"",
+        "title": "Tales of Terror and Mystery",
+        "author": "Arthur Conan Doyle",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/537",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "05:01": [
+      {
+        "time": "05:01",
+        "before": "“",
+        "time_phrase": "One minute past five",
+        "after": ",” replied Gideon Spilett directly. They had now only …",
+        "quote": "“One minute past five,” replied Gideon Spilett directly. They had now only …",
+        "title": "The Mysterious Island",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/1268",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "05:05": [
+      {
+        "time": "05:05",
+        "before": "… watch, and it had stopped at ",
+        "time_phrase": "five minutes past five",
+        "after": " o’clock. The time, however, could not refer to …",
+        "quote": "… watch, and it had stopped at five minutes past five o’clock. The time, however, could not refer to …",
+        "title": "The Diamond Ship",
+        "author": "Max Pemberton",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/55993",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "05:28": [
+      {
+        "time": "05:28",
+        "before": "… I shall get to Knype at ",
+        "time_phrase": "5.28",
+        "after": ", and take the Loop. I've been very busy, …",
+        "quote": "… I shall get to Knype at 5.28, and take the Loop. I've been very busy, …",
+        "title": "The Old Wives' Tale",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/5247",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "05:29": [
+      {
+        "time": "05:29",
+        "before": "… reached Deacon Mason's barn at exactly ",
+        "time_phrase": "twenty-nine minutes past five",
+        "after": ". Hiram was on hand to put up the …",
+        "quote": "… reached Deacon Mason's barn at exactly twenty-nine minutes past five. Hiram was on hand to put up the …",
+        "title": "Quincy Adams Sawyer and Mason's Corner Folks",
+        "author": "Charles Felton Pidgin",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/16414",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "05:43": [
+      {
+        "time": "05:43",
+        "before": "… was back in St Abbots at ",
+        "time_phrase": "5.43",
+        "after": ". That would give him barely an hour in …",
+        "quote": "… was back in St Abbots at 5.43. That would give him barely an hour in …",
+        "title": "The eyes of Max Carrados",
+        "author": "Ernest Bramah",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/77788",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "05:54": [
+      {
+        "time": "05:54",
+        "before": "… Edward Henry Machin reflected as at ",
+        "time_phrase": "six minutes to six",
+        "after": " he approached his own dwelling at the top …",
+        "quote": "… Edward Henry Machin reflected as at six minutes to six he approached his own dwelling at the top …",
+        "title": "The Regent",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12611",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "06:16": [
+      {
+        "time": "06:16",
+        "before": "At ",
+        "time_phrase": "sixteen minutes past six",
+        "after": " they were both dressed, and Simeon was showing …",
+        "quote": "At sixteen minutes past six they were both dressed, and Simeon was showing …",
+        "title": "The Matador of the Five Towns and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12995",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "06:21": [
+      {
+        "time": "06:21",
+        "before": "At ",
+        "time_phrase": "six twenty-one",
+        "after": " they were having breakfast in the little dining-room, …",
+        "quote": "At six twenty-one they were having breakfast in the little dining-room, …",
+        "title": "The Matador of the Five Towns and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12995",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "06:42": [
+      {
+        "time": "06:42",
+        "before": "… been sent off from Waterloo at ",
+        "time_phrase": "6.42",
+        "after": ".",
+        "quote": "… been sent off from Waterloo at 6.42.",
+        "title": "The Amateur Cracksman",
+        "author": "E. W. Hornung",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/706",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "06:59": [
+      {
+        "time": "06:59",
+        "before": "… the clock. The hands stood at ",
+        "time_phrase": "one minute to seven",
+        "after": ". The whole thing had taken a little over …",
+        "quote": "… the clock. The hands stood at one minute to seven. The whole thing had taken a little over …",
+        "title": "The adventures of Dr. Thorndyke (The singing bone)",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59478",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "07:01": [
+      {
+        "time": "07:01",
+        "before": "… that out of Sir Joseph. At ",
+        "time_phrase": "one minute past seven",
+        "after": ", Greenwich mean time, we may be off together. …",
+        "quote": "… that out of Sir Joseph. At one minute past seven, Greenwich mean time, we may be off together. …",
+        "title": "Miss or Mrs.?",
+        "author": "Wilkie Collins",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/1621",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "07:11": [
+      {
+        "time": "07:11",
+        "before": "… express, and leaving Lambeth Bridge at ",
+        "time_phrase": "seven-eleven",
+        "after": ", should not stop again until it fetched Swanstead …",
+        "quote": "… express, and leaving Lambeth Bridge at seven-eleven, should not stop again until it fetched Swanstead …",
+        "title": "Four Max Carrados Detective Stories",
+        "author": "Ernest Bramah",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12932",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "07:12": [
+      {
+        "time": "07:12",
+        "before": "… sergeant with me. We arrived at ",
+        "time_phrase": "twelve minutes past seven",
+        "after": ", and then the general, who had galloped his …",
+        "quote": "… sergeant with me. We arrived at twelve minutes past seven, and then the general, who had galloped his …",
+        "title": "The adventures of Dr. Thorndyke (The singing bone)",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59478",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "07:23": [
+      {
+        "time": "07:23",
+        "before": "“At ",
+        "time_phrase": "twenty-three minutes past seven",
+        "after": ",” replied Gauthier Ralph; “and the next does not …",
+        "quote": "“At twenty-three minutes past seven,” replied Gauthier Ralph; “and the next does not …",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "07:28": [
+      {
+        "time": "07:28",
+        "before": "… surgeon of Saint Clement Danes. At ",
+        "time_phrase": "seven twenty-eight a.m",
+        "after": "., on Thursday, the 19th of October, I was …",
+        "quote": "… surgeon of Saint Clement Danes. At seven twenty-eight a.m., on Thursday, the 19th of October, I was …",
+        "title": "Helen Vardon's confession",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/76728",
+        "am_pm_confirmed": true,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "07:34": [
+      {
+        "time": "07:34",
+        "before": "… on Thames, eleven miles out, at ",
+        "time_phrase": "seven-thirty-four",
+        "after": ". Then it stopped on and off from Swanstead …",
+        "quote": "… on Thames, eleven miles out, at seven-thirty-four. Then it stopped on and off from Swanstead …",
+        "title": "Four Max Carrados Detective Stories",
+        "author": "Ernest Bramah",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12932",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "07:39": [
+      {
+        "time": "07:39",
+        "before": "The time, too, was speeding on. ",
+        "time_phrase": "Twenty-one minutes to eight",
+        "after": "! In a few minutes more he must set …",
+        "quote": "The time, too, was speeding on. Twenty-one minutes to eight! In a few minutes more he must set …",
+        "title": "The adventures of Dr. Thorndyke (The singing bone)",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59478",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "07:41": [
+      {
+        "time": "07:41",
+        "before": "",
+        "time_phrase": "Nineteen minutes to eight",
+        "after": "! It was time to start. He took up …",
+        "quote": "Nineteen minutes to eight! It was time to start. He took up …",
+        "title": "The adventures of Dr. Thorndyke (The singing bone)",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59478",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "08:42": [
+      {
+        "time": "08:42",
+        "before": "The clock indicated ",
+        "time_phrase": "eighteen minutes to nine",
+        "after": ".",
+        "quote": "The clock indicated eighteen minutes to nine.",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "08:43": [
+      {
+        "time": "08:43",
+        "before": "“",
+        "time_phrase": "Seventeen minutes to nine",
+        "after": ",” said Thomas Flanagan, as he cut the cards …",
+        "quote": "“Seventeen minutes to nine,” said Thomas Flanagan, as he cut the cards …",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      },
+      {
+        "time": "08:43",
+        "before": "… and sat down. The clock showed ",
+        "time_phrase": "seventeen minutes to nine",
+        "after": ". His piece was advertised to start at eight-thirty …",
+        "quote": "… and sat down. The clock showed seventeen minutes to nine. His piece was advertised to start at eight-thirty …",
+        "title": "A Great Man",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/29860",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "08:44": [
+      {
+        "time": "08:44",
+        "before": "“",
+        "time_phrase": "Sixteen minutes to nine",
+        "after": "!” said John Sullivan, in a voice which betrayed …",
+        "quote": "“Sixteen minutes to nine!” said John Sullivan, in a voice which betrayed …",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "08:46": [
+      {
+        "time": "08:46",
+        "before": "… clock again, and it was only ",
+        "time_phrase": "fourteen minutes to nine",
+        "after": ". He had guessed it might be fourteen minutes …",
+        "quote": "… clock again, and it was only fourteen minutes to nine. He had guessed it might be fourteen minutes …",
+        "title": "A Great Man",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/29860",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "08:48": [
+      {
+        "time": "08:48",
+        "before": "\"It only wants ",
+        "time_phrase": "twelve minutes to nine",
+        "after": ",\" Constance pointed out.",
+        "quote": "\"It only wants twelve minutes to nine,\" Constance pointed out.",
+        "title": "The Old Wives' Tale",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/5247",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "09:21": [
+      {
+        "time": "09:21",
+        "before": "… that is near your destination. At ",
+        "time_phrase": "nine twenty-one",
+        "after": " you passed under a bridge, going westward. That …",
+        "quote": "… that is near your destination. At nine twenty-one you passed under a bridge, going westward. That …",
+        "title": "The Mystery of 31 New Inn",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12187",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "09:22": [
+      {
+        "time": "09:22",
+        "before": "… Instead, the clock pointed to only ",
+        "time_phrase": "twenty-two minutes past nine",
+        "after": ".",
+        "quote": "… Instead, the clock pointed to only twenty-two minutes past nine.",
+        "title": "The Matador of the Five Towns and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12995",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "09:57": [
+      {
+        "time": "09:57",
+        "before": "\"It is ",
+        "time_phrase": "three minutes to ten",
+        "after": ",\" cried Clara, suddenly, glancing at the clock.",
+        "quote": "\"It is three minutes to ten,\" cried Clara, suddenly, glancing at the clock.",
+        "title": "Beyond the City",
+        "author": "Arthur Conan Doyle",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/356",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "09:58": [
+      {
+        "time": "09:58",
+        "before": "… of the Holborn Restaurant at precisely ",
+        "time_phrase": "two minutes to ten",
+        "after": ". Got that?\"",
+        "quote": "… of the Holborn Restaurant at precisely two minutes to ten. Got that?\"",
+        "title": "The Charing Cross Mystery",
+        "author": "J. S. Fletcher",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59893",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "10:38": [
+      {
+        "time": "10:38",
+        "before": "… be done to a turn at ",
+        "time_phrase": "twenty-two minutes before eleven",
+        "after": ".’",
+        "quote": "… be done to a turn at twenty-two minutes before eleven.’",
+        "title": "The Old Curiosity Shop",
+        "author": "Charles Dickens",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/700",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "11:18": [
+      {
+        "time": "11:18",
+        "before": "But at ",
+        "time_phrase": "eighteen minutes past eleven",
+        "after": " the clock had audibly struck neither the hour …",
+        "quote": "But at eighteen minutes past eleven the clock had audibly struck neither the hour …",
+        "title": "Mr. Prohack",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12773",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "11:21": [
+      {
+        "time": "11:21",
+        "before": "… train to Willesden. It left at ",
+        "time_phrase": "11.21",
+        "after": ", I remember, and Raffles was put out to …",
+        "quote": "… train to Willesden. It left at 11.21, I remember, and Raffles was put out to …",
+        "title": "The Amateur Cracksman",
+        "author": "E. W. Hornung",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/706",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "11:29": [
+      {
+        "time": "11:29",
+        "before": "… the error. Now from this moment, ",
+        "time_phrase": "twenty-nine minutes after eleven",
+        "after": ", a.m., this Wednesday, 2nd October, you are in …",
+        "quote": "… the error. Now from this moment, twenty-nine minutes after eleven, a.m., this Wednesday, 2nd October, you are in …",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": true,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "12:32": [
+      {
+        "time": "12:32",
+        "before": "\"Eh--she intended to meet you at ",
+        "time_phrase": "12.32",
+        "after": ".\"",
+        "quote": "\"Eh--she intended to meet you at 12.32.\"",
+        "title": "Amusement Only",
+        "author": "Richard Marsh",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/38188",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "12:47": [
+      {
+        "time": "12:47",
+        "before": "… Reform is famous. He rose at ",
+        "time_phrase": "thirteen minutes to one",
+        "after": ", and directed his steps towards the large hall, …",
+        "quote": "… Reform is famous. He rose at thirteen minutes to one, and directed his steps towards the large hall, …",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "12:51": [
+      {
+        "time": "12:51",
+        "before": "‘Well, they’re at Luton at ",
+        "time_phrase": "12.51",
+        "after": ". But that’s another case of St Albans. You …",
+        "quote": "‘Well, they’re at Luton at 12.51. But that’s another case of St Albans. You …",
+        "title": "The Beetle",
+        "author": "Richard Marsh",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/5164",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "12:57": [
+      {
+        "time": "12:57",
+        "before": "At ",
+        "time_phrase": "three minutes of one",
+        "after": " o'clock he handed a sheet of blank paper …",
+        "quote": "At three minutes of one o'clock he handed a sheet of blank paper …",
+        "title": "The Leak",
+        "author": "Jacques Futrelle",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/37146",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      },
+      {
+        "time": "12:57",
+        "before": "… and before that clock strikes—it wants ",
+        "time_phrase": "three minutes of one",
+        "after": "—you’re a free woman!’",
+        "quote": "… and before that clock strikes—it wants three minutes of one—you’re a free woman!’",
+        "title": "Wuthering Heights",
+        "author": "Emily Brontë",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/768",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "13:13": [
+      {
+        "time": "13:13",
+        "before": "It was ",
+        "time_phrase": "thirteen minutes past one",
+        "after": ".",
+        "quote": "It was thirteen minutes past one.",
+        "title": "A Journey into the Interior of the Earth",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/3748",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "13:29": [
+      {
+        "time": "13:29",
+        "before": "… train is due at Bedford at ",
+        "time_phrase": "1.29",
+        "after": "--send your wire there. There ought to be plenty …",
+        "quote": "… train is due at Bedford at 1.29--send your wire there. There ought to be plenty …",
+        "title": "The Beetle",
+        "author": "Richard Marsh",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/5164",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "13:41": [
+      {
+        "time": "13:41",
+        "before": "… over his berth; and it was ",
+        "time_phrase": "nineteen minutes to two",
+        "after": " when he returned, head first, with the phial …",
+        "quote": "… over his berth; and it was nineteen minutes to two when he returned, head first, with the phial …",
+        "title": "The Amateur Cracksman",
+        "author": "E. W. Hornung",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/706",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "14:01": [
+      {
+        "time": "14:01",
+        "before": "Arthur arrived in London at ",
+        "time_phrase": "one minute past two",
+        "after": ". He got out of the train with no …",
+        "quote": "Arthur arrived in London at one minute past two. He got out of the train with no …",
+        "title": "The Matador of the Five Towns and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12995",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "15:01": [
+      {
+        "time": "15:01",
+        "before": "… message which was coming. Exactly at ",
+        "time_phrase": "one minute after three",
+        "after": " he said suddenly:",
+        "quote": "… message which was coming. Exactly at one minute after three he said suddenly:",
+        "title": "The Fellowship of the Frog",
+        "author": "Edgar Wallace",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/69789",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "15:51": [
+      {
+        "time": "15:51",
+        "before": "… _Whitaker_) that the sun rose at ",
+        "time_phrase": "3.51",
+        "after": ", in case he thought of breaking in anywhere …",
+        "quote": "… _Whitaker_) that the sun rose at 3.51, in case he thought of breaking in anywhere …",
+        "title": "Mr. Justice Raffles",
+        "author": "E. W. Hornung",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/9806",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "15:57": [
+      {
+        "time": "15:57",
+        "before": "… landing of the double staircase indicated ",
+        "time_phrase": "three minutes to four",
+        "after": ". During the drive she had begun by expecting …",
+        "quote": "… landing of the double staircase indicated three minutes to four. During the drive she had begun by expecting …",
+        "title": "Leonora",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/13723",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "16:02": [
+      {
+        "time": "16:02",
+        "before": "… at his watch, which stood at ",
+        "time_phrase": "two minutes past four",
+        "after": ", and dropped the letter into the box.",
+        "quote": "… at his watch, which stood at two minutes past four, and dropped the letter into the box.",
+        "title": "The shadow of the Wolf",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/75244",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "16:31": [
+      {
+        "time": "16:31",
+        "before": "… leaves Liverpool at six o'clock. At ",
+        "time_phrase": "four thirty-one",
+        "after": " exactly by the station clock the special train, …",
+        "quote": "… leaves Liverpool at six o'clock. At four thirty-one exactly by the station clock the special train, …",
+        "title": "Tales of Terror and Mystery",
+        "author": "Arthur Conan Doyle",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/537",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "16:47": [
+      {
+        "time": "16:47",
+        "before": "… Swanstead arriving at Lambeth Bridge at ",
+        "time_phrase": "4.47",
+        "after": ",” remarked Beedel.",
+        "quote": "… Swanstead arriving at Lambeth Bridge at 4.47,” remarked Beedel.",
+        "title": "The eyes of Max Carrados",
+        "author": "Ernest Bramah",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/77788",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "17:01": [
+      {
+        "time": "17:01",
+        "before": "“",
+        "time_phrase": "One minute past five",
+        "after": ",” replied Gideon Spilett directly. They had now only …",
+        "quote": "“One minute past five,” replied Gideon Spilett directly. They had now only …",
+        "title": "The Mysterious Island",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/1268",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "17:14": [
+      {
+        "time": "17:14",
+        "before": "… to alight upon the platform. At ",
+        "time_phrase": "5:14",
+        "after": " the journey to Manchester was resumed, and Rugby …",
+        "quote": "… to alight upon the platform. At 5:14 the journey to Manchester was resumed, and Rugby …",
+        "title": "Tales of Terror and Mystery",
+        "author": "Arthur Conan Doyle",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/537",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "17:29": [
+      {
+        "time": "17:29",
+        "before": "… reached Deacon Mason's barn at exactly ",
+        "time_phrase": "twenty-nine minutes past five",
+        "after": ". Hiram was on hand to put up the …",
+        "quote": "… reached Deacon Mason's barn at exactly twenty-nine minutes past five. Hiram was on hand to put up the …",
+        "title": "Quincy Adams Sawyer and Mason's Corner Folks",
+        "author": "Charles Felton Pidgin",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/16414",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "17:43": [
+      {
+        "time": "17:43",
+        "before": "… was back in St Abbots at ",
+        "time_phrase": "5.43",
+        "after": ". That would give him barely an hour in …",
+        "quote": "… was back in St Abbots at 5.43. That would give him barely an hour in …",
+        "title": "The eyes of Max Carrados",
+        "author": "Ernest Bramah",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/77788",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "17:52": [
+      {
+        "time": "17:52",
+        "before": "… \"Still, you'd better get up. It's ",
+        "time_phrase": "eight minutes to six",
+        "after": ". We've got an hour and eighteen minutes.\"",
+        "quote": "… \"Still, you'd better get up. It's eight minutes to six. We've got an hour and eighteen minutes.\"",
+        "title": "The Matador of the Five Towns and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12995",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "17:54": [
+      {
+        "time": "17:54",
+        "before": "… Edward Henry Machin reflected as at ",
+        "time_phrase": "six minutes to six",
+        "after": " he approached his own dwelling at the top …",
+        "quote": "… Edward Henry Machin reflected as at six minutes to six he approached his own dwelling at the top …",
+        "title": "The Regent",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12611",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "18:16": [
+      {
+        "time": "18:16",
+        "before": "At ",
+        "time_phrase": "sixteen minutes past six",
+        "after": " they were both dressed, and Simeon was showing …",
+        "quote": "At sixteen minutes past six they were both dressed, and Simeon was showing …",
+        "title": "The Matador of the Five Towns and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12995",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "18:21": [
+      {
+        "time": "18:21",
+        "before": "At ",
+        "time_phrase": "six twenty-one",
+        "after": " they were having breakfast in the little dining-room, …",
+        "quote": "At six twenty-one they were having breakfast in the little dining-room, …",
+        "title": "The Matador of the Five Towns and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12995",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "18:42": [
+      {
+        "time": "18:42",
+        "before": "… been sent off from Waterloo at ",
+        "time_phrase": "6.42",
+        "after": ".",
+        "quote": "… been sent off from Waterloo at 6.42.",
+        "title": "The Amateur Cracksman",
+        "author": "E. W. Hornung",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/706",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "18:59": [
+      {
+        "time": "18:59",
+        "before": "… the clock. The hands stood at ",
+        "time_phrase": "one minute to seven",
+        "after": ". The whole thing had taken a little over …",
+        "quote": "… the clock. The hands stood at one minute to seven. The whole thing had taken a little over …",
+        "title": "The adventures of Dr. Thorndyke (The singing bone)",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59478",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "19:01": [
+      {
+        "time": "19:01",
+        "before": "… that out of Sir Joseph. At ",
+        "time_phrase": "one minute past seven",
+        "after": ", Greenwich mean time, we may be off together. …",
+        "quote": "… that out of Sir Joseph. At one minute past seven, Greenwich mean time, we may be off together. …",
+        "title": "Miss or Mrs.?",
+        "author": "Wilkie Collins",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/1621",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "19:11": [
+      {
+        "time": "19:11",
+        "before": "… express, and leaving Lambeth Bridge at ",
+        "time_phrase": "seven-eleven",
+        "after": ", should not stop again until it fetched Swanstead …",
+        "quote": "… express, and leaving Lambeth Bridge at seven-eleven, should not stop again until it fetched Swanstead …",
+        "title": "Four Max Carrados Detective Stories",
+        "author": "Ernest Bramah",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12932",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "19:12": [
+      {
+        "time": "19:12",
+        "before": "… sergeant with me. We arrived at ",
+        "time_phrase": "twelve minutes past seven",
+        "after": ", and then the general, who had galloped his …",
+        "quote": "… sergeant with me. We arrived at twelve minutes past seven, and then the general, who had galloped his …",
+        "title": "The adventures of Dr. Thorndyke (The singing bone)",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59478",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "19:23": [
+      {
+        "time": "19:23",
+        "before": "“At ",
+        "time_phrase": "twenty-three minutes past seven",
+        "after": ",” replied Gauthier Ralph; “and the next does not …",
+        "quote": "“At twenty-three minutes past seven,” replied Gauthier Ralph; “and the next does not …",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "19:32": [
+      {
+        "time": "19:32",
+        "before": "… old lady living over there at ",
+        "time_phrase": "seven-thirty-two",
+        "after": ",\" he said, \"who has a room, I think. …",
+        "quote": "… old lady living over there at seven-thirty-two,\" he said, \"who has a room, I think. …",
+        "title": "The \"Genius\"",
+        "author": "Theodore Dreiser",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/31824",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "19:34": [
+      {
+        "time": "19:34",
+        "before": "… on Thames, eleven miles out, at ",
+        "time_phrase": "seven-thirty-four",
+        "after": ". Then it stopped on and off from Swanstead …",
+        "quote": "… on Thames, eleven miles out, at seven-thirty-four. Then it stopped on and off from Swanstead …",
+        "title": "Four Max Carrados Detective Stories",
+        "author": "Ernest Bramah",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12932",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "19:39": [
+      {
+        "time": "19:39",
+        "before": "The time, too, was speeding on. ",
+        "time_phrase": "Twenty-one minutes to eight",
+        "after": "! In a few minutes more he must set …",
+        "quote": "The time, too, was speeding on. Twenty-one minutes to eight! In a few minutes more he must set …",
+        "title": "The adventures of Dr. Thorndyke (The singing bone)",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59478",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "19:41": [
+      {
+        "time": "19:41",
+        "before": "",
+        "time_phrase": "Nineteen minutes to eight",
+        "after": "! It was time to start. He took up …",
+        "quote": "Nineteen minutes to eight! It was time to start. He took up …",
+        "title": "The adventures of Dr. Thorndyke (The singing bone)",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59478",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "20:07": [
+      {
+        "time": "20:07",
+        "before": "… slate. “He will be clear at ",
+        "time_phrase": "seven minutes past eight this evening",
+        "after": ". Yes, he could just manage it then. He …",
+        "quote": "… slate. “He will be clear at seven minutes past eight this evening. Yes, he could just manage it then. He …",
+        "title": "The Stark Munro Letters Being series of twelve letters written by J. Stark Munro, M.B., to his friend and former fellow-student, Herbert Swanborough, of Lowell, Massachusetts, during the years 1881-1884",
+        "author": "Arthur Conan Doyle",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/290",
+        "am_pm_confirmed": true,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "20:27": [
+      {
+        "time": "20:27",
+        "before": "… abominably late. It was due at ",
+        "time_phrase": "eight-twenty-seven",
+        "after": ", but it was nearly ten when we reached …",
+        "quote": "… abominably late. It was due at eight-twenty-seven, but it was nearly ten when we reached …",
+        "title": "Mr. Standfast",
+        "author": "John Buchan",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/560",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "20:29": [
+      {
+        "time": "20:29",
+        "before": "… Aloysius Gonzaga), sunrise 3.33 a.m., sunset ",
+        "time_phrase": "8.29 p.m.",
+        "after": "",
+        "quote": "… Aloysius Gonzaga), sunrise 3.33 a.m., sunset 8.29 p.m.",
+        "title": "Ulysses",
+        "author": "James Joyce",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/4300",
+        "am_pm_confirmed": true,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "20:42": [
+      {
+        "time": "20:42",
+        "before": "The clock indicated ",
+        "time_phrase": "eighteen minutes to nine",
+        "after": ".",
+        "quote": "The clock indicated eighteen minutes to nine.",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "20:43": [
+      {
+        "time": "20:43",
+        "before": "“",
+        "time_phrase": "Seventeen minutes to nine",
+        "after": ",” said Thomas Flanagan, as he cut the cards …",
+        "quote": "“Seventeen minutes to nine,” said Thomas Flanagan, as he cut the cards …",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      },
+      {
+        "time": "20:43",
+        "before": "… and sat down. The clock showed ",
+        "time_phrase": "seventeen minutes to nine",
+        "after": ". His piece was advertised to start at eight-thirty …",
+        "quote": "… and sat down. The clock showed seventeen minutes to nine. His piece was advertised to start at eight-thirty …",
+        "title": "A Great Man",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/29860",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "20:44": [
+      {
+        "time": "20:44",
+        "before": "“",
+        "time_phrase": "Sixteen minutes to nine",
+        "after": "!” said John Sullivan, in a voice which betrayed …",
+        "quote": "“Sixteen minutes to nine!” said John Sullivan, in a voice which betrayed …",
+        "title": "Around the World in Eighty Days",
+        "author": "Jules Verne",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/103",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "20:46": [
+      {
+        "time": "20:46",
+        "before": "… clock again, and it was only ",
+        "time_phrase": "fourteen minutes to nine",
+        "after": ". He had guessed it might be fourteen minutes …",
+        "quote": "… clock again, and it was only fourteen minutes to nine. He had guessed it might be fourteen minutes …",
+        "title": "A Great Man",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/29860",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "20:48": [
+      {
+        "time": "20:48",
+        "before": "\"It only wants ",
+        "time_phrase": "twelve minutes to nine",
+        "after": ",\" Constance pointed out.",
+        "quote": "\"It only wants twelve minutes to nine,\" Constance pointed out.",
+        "title": "The Old Wives' Tale",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/5247",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "21:21": [
+      {
+        "time": "21:21",
+        "before": "… that is near your destination. At ",
+        "time_phrase": "nine twenty-one",
+        "after": " you passed under a bridge, going westward. That …",
+        "quote": "… that is near your destination. At nine twenty-one you passed under a bridge, going westward. That …",
+        "title": "The Mystery of 31 New Inn",
+        "author": "R. Austin Freeman",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12187",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "21:22": [
+      {
+        "time": "21:22",
+        "before": "… Instead, the clock pointed to only ",
+        "time_phrase": "twenty-two minutes past nine",
+        "after": ".",
+        "quote": "… Instead, the clock pointed to only twenty-two minutes past nine.",
+        "title": "The Matador of the Five Towns and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12995",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "21:43": [
+      {
+        "time": "21:43",
+        "before": "The clock under the orchestra showed ",
+        "time_phrase": "seventeen minutes to ten",
+        "after": ".",
+        "quote": "The clock under the orchestra showed seventeen minutes to ten.",
+        "title": "The Loot of Cities Being the Adventures of a Millionaire in Search of Joy (a Fantasia); and Other Stories",
+        "author": "Arnold Bennett",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/63580",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "21:57": [
+      {
+        "time": "21:57",
+        "before": "\"It is ",
+        "time_phrase": "three minutes to ten",
+        "after": ",\" cried Clara, suddenly, glancing at the clock.",
+        "quote": "\"It is three minutes to ten,\" cried Clara, suddenly, glancing at the clock.",
+        "title": "Beyond the City",
+        "author": "Arthur Conan Doyle",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/356",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "21:58": [
+      {
+        "time": "21:58",
+        "before": "… of the Holborn Restaurant at precisely ",
+        "time_phrase": "two minutes to ten",
+        "after": ". Got that?\"",
+        "quote": "… of the Holborn Restaurant at precisely two minutes to ten. Got that?\"",
+        "title": "The Charing Cross Mystery",
+        "author": "J. S. Fletcher",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/59893",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "22:27": [
+      {
+        "time": "22:27",
+        "before": "… Bradgate. High tide there was at ",
+        "time_phrase": "10.27 p.m.",
+        "after": " on the 15th of June.",
+        "quote": "… Bradgate. High tide there was at 10.27 p.m. on the 15th of June.",
+        "title": "The Thirty-Nine Steps",
+        "author": "John Buchan",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/558",
+        "am_pm_confirmed": true,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "22:38": [
+      {
+        "time": "22:38",
+        "before": "… be done to a turn at ",
+        "time_phrase": "twenty-two minutes before eleven",
+        "after": ".’",
+        "quote": "… be done to a turn at twenty-two minutes before eleven.’",
+        "title": "The Old Curiosity Shop",
+        "author": "Charles Dickens",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/700",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "22:57": [
+      {
+        "time": "22:57",
+        "before": "\"It is now ",
+        "time_phrase": "three minutes to eleven",
+        "after": ". I received the photograph at twenty past eight.\"",
+        "quote": "\"It is now three minutes to eleven. I received the photograph at twenty past eight.\"",
+        "title": "Four Max Carrados Detective Stories",
+        "author": "Ernest Bramah",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/12932",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ],
+    "23:21": [
+      {
+        "time": "23:21",
+        "before": "… train to Willesden. It left at ",
+        "time_phrase": "11.21",
+        "after": ", I remember, and Raffles was put out to …",
+        "quote": "… train to Willesden. It left at 11.21, I remember, and Raffles was put out to …",
+        "title": "The Amateur Cracksman",
+        "author": "E. W. Hornung",
+        "language": "en",
+        "source_url": "https://www.gutenberg.org/ebooks/706",
+        "am_pm_confirmed": false,
+        "verification": "Source text matched; clock meaning extracted automatically. Review before adding.",
+        "turkish_author": false
+      }
+    ]
+  }
+}

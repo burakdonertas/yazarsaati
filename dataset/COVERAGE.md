@@ -2,8 +2,8 @@
 
 - **Kapsanan benzersiz dakika:** **726 / 1440** (**%50.4**)
 - **Eksik dakika:** **714 / 1440**
-- **Toplam alıntı:** **1299** (714 kitap, 406 yazar)
-- **Saf Türk yazarlar demo seçkisi:** **42** alıntı
+- **Toplam alıntı:** **1292** (713 kitap, 406 yazar)
+- **Saf Türk yazarlar demo seçkisi:** **41** alıntı
 
 ## 24×60 Görsel Kapsama Haritası
 `█` = en az 1 gerçek kitap alıntısı var &nbsp;|&nbsp; `·` = eksik dakika

@@ -3,7 +3,7 @@
     "name": "Yazar Saati — Saf Türk Yazarlar Seçkisi",
     "language": "tr",
     "generated_at": "2026-12-30",
-    "total_quotes": 42,
+    "total_quotes": 41,
     "authors": [
       "Cemal Süreya",
       "Hüseyin Rahmi Gürpınar",
@@ -71,15 +71,6 @@
       "author": "Sabahattin Ali"
     },
     {
-      "time": "01:00",
-      "before": "Türk muhitinde, gece alaturka ",
-      "time_phrase": "saat birden",
-      "after": " sonra bütün perdeler iner, sokaklar tenhalaşır.",
-      "quote": "Türk muhitinde, gece alaturka saat birden sonra bütün perdeler iner, sokaklar tenhalaşır.",
-      "title": "Aşk Dalgası",
-      "author": "Ömer Seyfettin"
-    },
-    {
       "time": "01:02",
       "before": "Gece ",
       "time_phrase": "saat biri geçiyor",
@@ -116,15 +107,6 @@
       "author": "Orhan Kemal"
     },
     {
-      "time": "06:30",
-      "before": "",
-      "time_phrase": "Saat altı buçuğa",
-      "after": " gelince beni gezintide yalnız bırakır, eve döner, yedi buçuğa kadar yemeği hazırlar, ben gelince yemeği hazır bulur, otururum.",
-      "quote": "Saat altı buçuğa gelince beni gezintide yalnız bırakır, eve döner, yedi buçuğa kadar yemeği hazırlar, ben gelince yemeği hazır bulur, otururum.",
-      "title": "Fon Sadriştayn’ın Karısı",
-      "author": "Ömer Seyfettin"
-    },
-    {
       "time": "07:30",
       "before": "Aksaray’da oturur, bir tramvay, bir vapur, yirmi dakika da yayan yol, ",
       "time_phrase": "saat yedi buçukta",
@@ -132,6 +114,15 @@
       "quote": "Aksaray’da oturur, bir tramvay, bir vapur, yirmi dakika da yayan yol, saat yedi buçukta hastanededir.",
       "title": "Cankurtaran",
       "author": "Sabahattin Ali"
+    },
+    {
+      "time": "08:00",
+      "before": "Ben ",
+      "time_phrase": "saat sekizde",
+      "after": " gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
+      "quote": "Ben saat sekizde gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
+      "title": "Fon Sadriştayn’ın Karısı",
+      "author": "Ömer Seyfettin"
     },
     {
       "time": "08:54",
@@ -233,11 +224,11 @@
       "author": "Sabahattin Ali"
     },
     {
-      "time": "20:00",
-      "before": "Ben ",
-      "time_phrase": "saat sekizde",
-      "after": " gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
-      "quote": "Ben saat sekizde gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
+      "time": "18:30",
+      "before": "",
+      "time_phrase": "Saat altı buçuğa",
+      "after": " gelince beni gezintide yalnız bırakır, eve döner, yedi buçuğa kadar yemeği hazırlar, ben gelince yemeği hazır bulur, otururum.",
+      "quote": "Saat altı buçuğa gelince beni gezintide yalnız bırakır, eve döner, yedi buçuğa kadar yemeği hazırlar, ben gelince yemeği hazır bulur, otururum.",
       "title": "Fon Sadriştayn’ın Karısı",
       "author": "Ömer Seyfettin"
     },
@@ -299,8 +290,8 @@
       "time": "22:55",
       "before": "",
       "time_phrase": "Saat on bire",
-      "after": " kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu bekledim.",
-      "quote": "Saat on bire kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu bekledim.",
+      "after": " kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu beklemeğe başladım. Fakat gelmedi.",
+      "quote": "Saat on bire kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu beklemeğe başladım. Fakat gelmedi.",
       "title": "Kürk Mantolu Madonna",
       "author": "Sabahattin Ali"
     },

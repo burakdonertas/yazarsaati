@@ -8,10 +8,10 @@
     "covered_minutes": 726,
     "missing_minutes": 714,
     "coverage_percent": 50.42,
-    "total_quotes": 1299,
-    "turkish_author_quotes": 65,
+    "total_quotes": 1292,
+    "turkish_author_quotes": 58,
     "unique_authors": 406,
-    "unique_books": 714,
+    "unique_books": 713,
     "sources": [
       "Türkçe Vikikaynak (tr.wikisource.org) — Kamu malı / CC BY-SA 4.0 Türk edebiyatı eserleri",
       "Türkçe Vikisöz (tr.wikiquote.org) — CC BY-SA 4.0 Türk yazar alıntıları",
@@ -32,20 +32,10 @@
       },
       {
         "time": "00:00",
-        "before": "Ocağın üstündeki harap ve ihtiyar saat ",
-        "time_phrase": "gece yarısının",
-        "after": " geçmiş olduğunu gösteriyordu.",
-        "quote": "Ocağın üstündeki harap ve ihtiyar saat gece yarısının geçmiş olduğunu gösteriyordu.",
-        "title": "Bomba",
-        "author": "Ömer Seyfettin",
-        "turkish_author": true
-      },
-      {
-        "time": "00:00",
         "before": "Dün ",
         "time_phrase": "gece yarısı",
-        "after": " karanlık bir sokakta gördüğü bir adamı tanımasına imkân var mıvdı?",
-        "quote": "Dün gece yarısı karanlık bir sokakta gördüğü bir adamı tanımasına imkân var mıvdı?",
+        "after": " karanlık bir sokakta gördüğü bir adamı tanımasına imkân var mıydı?",
+        "quote": "Dün gece yarısı karanlık bir sokakta gördüğü bir adamı tanımasına imkân var mıydı?",
         "title": "Kürk Mantolu Madonna",
         "author": "Sabahattin Ali",
         "turkish_author": true
@@ -728,16 +718,6 @@
       }
     ],
     "01:00": [
-      {
-        "time": "01:00",
-        "before": "Türk muhitinde, gece alaturka ",
-        "time_phrase": "saat birden",
-        "after": " sonra bütün perdeler iner, sokaklar tenhalaşır.",
-        "quote": "Türk muhitinde, gece alaturka saat birden sonra bütün perdeler iner, sokaklar tenhalaşır.",
-        "title": "Aşk Dalgası",
-        "author": "Ömer Seyfettin",
-        "turkish_author": true
-      },
       {
         "time": "01:00",
         "before": "Şu an aç değildi, otelde güzel bir kahvaltı yapmıştı, ama ",
@@ -1454,16 +1434,6 @@
     "02:30": [
       {
         "time": "02:30",
-        "before": "",
-        "time_phrase": "Saat iki buçuğa",
-        "after": " doğru Tiergarten’den geçerek Maria Puder’in oturduğu eve yaklaştım.",
-        "quote": "Saat iki buçuğa doğru Tiergarten’den geçerek Maria Puder’in oturduğu eve yaklaştım.",
-        "title": "Kürk Mantolu Madonna",
-        "author": "Sabahattin Ali",
-        "turkish_author": true
-      },
-      {
-        "time": "02:30",
         "before": "Aynı gece Wilbur, sancak başındaki hamakta, yaklaşık ",
         "time_phrase": "iki buçukta",
         "after": " uyandı.",
@@ -2020,16 +1990,6 @@
       }
     ],
     "03:30": [
-      {
-        "time": "03:30",
-        "before": "",
-        "time_phrase": "Saat üç buçuğa",
-        "after": " geliyordu. Acaba uyandı mı?",
-        "quote": "Saat üç buçuğa geliyordu. Acaba uyandı mı?",
-        "title": "Kürk Mantolu Madonna",
-        "author": "Sabahattin Ali",
-        "turkish_author": true
-      },
       {
         "time": "03:30",
         "before": "Hatta sabahın ta kendisinden önce, ",
@@ -3442,16 +3402,6 @@
     "06:00": [
       {
         "time": "06:00",
-        "before": "Dükkânlardan birinin önünde sallanan kocaman ",
-        "time_phrase": "saat altıyı",
-        "after": " gösteriyordu.",
-        "quote": "Dükkânlardan birinin önünde sallanan kocaman saat altıyı gösteriyordu.",
-        "title": "Kürk Mantolu Madonna",
-        "author": "Sabahattin Ali",
-        "turkish_author": true
-      },
-      {
-        "time": "06:00",
         "before": "“Sekreter, Bay Joseph Stangerson,” dedi Lestrade ciddi bir sesle, “bu sabah ",
         "time_phrase": "saat altı",
         "after": " civarında Halliday’in Özel Otelinde öldürüldü.”",
@@ -3758,16 +3708,6 @@
       }
     ],
     "06:30": [
-      {
-        "time": "06:30",
-        "before": "",
-        "time_phrase": "Saat altı buçuğa",
-        "after": " gelince beni gezintide yalnız bırakır, eve döner, yedi buçuğa kadar yemeği hazırlar, ben gelince yemeği hazır bulur, otururum.",
-        "quote": "Saat altı buçuğa gelince beni gezintide yalnız bırakır, eve döner, yedi buçuğa kadar yemeği hazırlar, ben gelince yemeği hazır bulur, otururum.",
-        "title": "Fon Sadriştayn’ın Karısı",
-        "author": "Ömer Seyfettin",
-        "turkish_author": true
-      },
       {
         "time": "06:30",
         "before": "Şimdi, sabahın ",
@@ -4774,6 +4714,16 @@
       }
     ],
     "08:00": [
+      {
+        "time": "08:00",
+        "before": "Ben ",
+        "time_phrase": "saat sekizde",
+        "after": " gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
+        "quote": "Ben saat sekizde gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
+        "title": "Fon Sadriştayn’ın Karısı",
+        "author": "Ömer Seyfettin",
+        "turkish_author": true
+      },
       {
         "time": "08:00",
         "before": "Sabah ",
@@ -12102,16 +12052,6 @@
     "20:00": [
       {
         "time": "20:00",
-        "before": "Ben ",
-        "time_phrase": "saat sekizde",
-        "after": " gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
-        "quote": "Ben saat sekizde gara gidiyorum. Her gün öğle üstü karım bir sefer tasıyla yemeğimi, ekmeğimi ayağıma getirir, her akşam gelir, beni alır.",
-        "title": "Fon Sadriştayn’ın Karısı",
-        "author": "Ömer Seyfettin",
-        "turkish_author": true
-      },
-      {
-        "time": "20:00",
         "before": "O gece Sainte-Agnes'teki tüm dükkânlar ",
         "time_phrase": "saat sekizde",
         "after": " kapandı, böylece tüccarlar ve kâtipleri panayıra katılabilsin.",
@@ -12640,16 +12580,6 @@
       }
     ],
     "21:00": [
-      {
-        "time": "21:00",
-        "before": "",
-        "time_phrase": "Saat tam dokuzda",
-        "after": ", ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
-        "quote": "Saat tam dokuzda, ziyaret günü olmadığı halde, nöbetçi doktordan hastayı görmek müsaadesini aldım.",
-        "title": "Kürk Mantolu Madonna",
-        "author": "Sabahattin Ali",
-        "turkish_author": true
-      },
       {
         "time": "21:00",
         "before": "Pequod'un ateş kazanları, bu yolculukta ilk kez gece ",
@@ -13704,8 +13634,8 @@
         "time": "22:55",
         "before": "",
         "time_phrase": "Saat on bire",
-        "after": " kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu bekledim.",
-        "quote": "Saat on bire kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu bekledim.",
+        "after": " kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu beklemeğe başladım. Fakat gelmedi.",
+        "quote": "Saat on bire kadar dolaştım ve gece Atlantik’in önünde, bir aşağı, bir yukarı gezinerek, onu beklemeğe başladım. Fakat gelmedi.",
         "title": "Kürk Mantolu Madonna",
         "author": "Sabahattin Ali",
         "turkish_author": true
